@@ -1,0 +1,10 @@
+# Ignore VS Code settings
+.vscode/
+
+# Ignore text and doc files
+*.txt
+*.docx
+
+# Ignore ZIP and PDF files outside github folder
+*.zip
+*.pdf
